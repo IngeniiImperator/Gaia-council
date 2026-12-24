@@ -1,0 +1,89 @@
+{
+  "status": "References preserved from user-supplied conversation; no independent bibliographic verification or source-file recovery performed.",
+  "references": [
+    {
+      "reference_key": "the_art_of_war",
+      "source_title": "The Art of War",
+      "source_attribution": "Sun Tzu",
+      "source_line_ranges": [
+        [
+          248,
+          248
+        ],
+        [
+          1886,
+          1890
+        ],
+        [
+          2461,
+          2461
+        ]
+      ],
+      "recovery_status": "title_and_author_in_transcript_only",
+      "book_text_included": false
+    },
+    {
+      "reference_key": "zero_to_one",
+      "source_title": "Zero to One",
+      "source_attribution": "Peter Thiel with Blake Masters",
+      "source_line_ranges": [
+        [
+          254,
+          254
+        ],
+        [
+          1892,
+          1898
+        ],
+        [
+          2467,
+          2467
+        ]
+      ],
+      "recovery_status": "title_and_authors_in_transcript_only",
+      "book_text_included": false
+    },
+    {
+      "reference_key": "cotobii",
+      "source_title": null,
+      "source_abbreviation": "COTOBII",
+      "source_line_ranges": [
+        [
+          250,
+          250
+        ],
+        [
+          1900,
+          1903
+        ],
+        [
+          2463,
+          2463
+        ]
+      ],
+      "recovery_status": "unresolved_abbreviation_do_not_expand",
+      "book_text_included": false
+    },
+    {
+      "reference_key": "tgtdb",
+      "source_title": null,
+      "source_abbreviation": "TGTDB",
+      "source_line_ranges": [
+        [
+          252,
+          252
+        ],
+        [
+          1905,
+          1908
+        ],
+        [
+          2465,
+          2465
+        ]
+      ],
+      "recovery_status": "unresolved_abbreviation_do_not_expand",
+      "book_text_included": false
+    }
+  ]
+}

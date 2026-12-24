@@ -1,0 +1,212 @@
+{
+  "scope": "PR #4 Foundation completeness supplement",
+  "source_export_sha256": "abbcc95db8de93195692331cf1658f35949c7a5e975c9133f60747819904d664",
+  "nested_archive_sha256": "c28496808a852b33afd92ddb26ec12d479abadf0f2d6f16826ab6d2de561b6fc",
+  "archive_crc_checks": "Both ZIP member CRC checks passed",
+  "copied_files": [
+    {
+      "target_path": "protocols/agent_lifecycle.md",
+      "source_archive": "gaia_project_phoenix_v1_1/00_sources/gaia_project_phoenix_v1_0.zip",
+      "source_path": "gaia_project_phoenix_v1_0/03_operational_protocols/agent_lifecycle.md",
+      "source_sha256": "6b594621929fbd93ceb18d2e025c5ef4383b6afb5855e0ed972236157725df0f",
+      "source_blob_sha": "67496fedd642becf495eb35410f2f4826b612d99",
+      "transformation": "text copied unchanged"
+    },
+    {
+      "target_path": "protocols/inter_agent_communication.md",
+      "source_archive": "gaia_project_phoenix_v1_1/00_sources/gaia_project_phoenix_v1_0.zip",
+      "source_path": "gaia_project_phoenix_v1_0/03_operational_protocols/inter_agent_communication.md",
+      "source_sha256": "d71d85d7f1dc5a51886e65df173307fe1cbc1a07069976236255a19d47ebff1a",
+      "source_blob_sha": "6756ca7b0cf9bbcaee64851b8a87166a26fae2a2",
+      "transformation": "text copied unchanged"
+    },
+    {
+      "target_path": "protocols/memory_governance.md",
+      "source_archive": "gaia_project_phoenix_v1_1/00_sources/gaia_project_phoenix_v1_0.zip",
+      "source_path": "gaia_project_phoenix_v1_0/03_operational_protocols/memory_governance.md",
+      "source_sha256": "1964c05800a381dfa610ae808d1d3838f1f0c382a10fd6c7d8dee030c40c2001",
+      "source_blob_sha": "4d7cf585291c265f427017a7b63b71dace742b7e",
+      "transformation": "text copied unchanged"
+    },
+    {
+      "target_path": "protocols/resource_governance.md",
+      "source_archive": "gaia_project_phoenix_v1_1/00_sources/gaia_project_phoenix_v1_0.zip",
+      "source_path": "gaia_project_phoenix_v1_0/03_operational_protocols/resource_governance.md",
+      "source_sha256": "87cc34a4628cd03b94ba88871bee4b56523930ccc9969d5c18dc92c8d7427d1e",
+      "source_blob_sha": "8c92489e81b94fb7c70951628b76351e0dc4cdd0",
+      "transformation": "text copied unchanged"
+    },
+    {
+      "target_path": "protocols/security_and_containment.md",
+      "source_archive": "gaia_project_phoenix_v1_1/00_sources/gaia_project_phoenix_v1_0.zip",
+      "source_path": "gaia_project_phoenix_v1_0/03_operational_protocols/security_and_containment.md",
+      "source_sha256": "ce6793f94477c2ea10289bf5fbcbafa47782d81759eb9759ec73fcc72cab4ebf",
+      "source_blob_sha": "0cb90195633cb5050d0b1321f0433a243df1a1a4",
+      "transformation": "text copied unchanged"
+    },
+    {
+      "target_path": "protocols/succession_and_continuity.md",
+      "source_archive": "gaia_project_phoenix_v1_1/00_sources/gaia_project_phoenix_v1_0.zip",
+      "source_path": "gaia_project_phoenix_v1_0/03_operational_protocols/succession_and_continuity.md",
+      "source_sha256": "2e77ae9e06b2a92c50a14b50345350234033f15cf2a068633abb582ea448f61a",
+      "source_blob_sha": "01b56cb03aa9107fcbcc3ac48f15cdb32912d864",
+      "transformation": "text copied unchanged"
+    },
+    {
+      "target_path": "protocols/validation_and_compliance.md",
+      "source_archive": "gaia_project_phoenix_v1_1/00_sources/gaia_project_phoenix_v1_0.zip",
+      "source_path": "gaia_project_phoenix_v1_0/03_operational_protocols/validation_and_compliance.md",
+      "source_sha256": "6408233e656c937b5ed217a5f91a0532d805c1d2c410cd883dc02517332ac8eb",
+      "source_blob_sha": "a085e195ea23cf576c1ed8fd896f0ab35197fd6e",
+      "transformation": "text copied unchanged"
+    },
+    {
+      "target_path": "architecture/council_responsibilities.mmd",
+      "source_archive": "gaia_project_phoenix_v1_1/00_sources/gaia_project_phoenix_v1_0.zip",
+      "source_path": "gaia_project_phoenix_v1_0/05_architecture/council_responsibilities.mmd",
+      "source_sha256": "5365fbf5cdb78d336bcc27af82e288afca05d042b4b1c9f9398cc66439686888",
+      "source_blob_sha": "625972c6ab48a77d2fc854891f510797044300c8",
+      "transformation": "text copied unchanged"
+    },
+    {
+      "target_path": "architecture/diagram_provenance.md",
+      "source_archive": "gaia_project_phoenix_v1_1/00_sources/gaia_project_phoenix_v1_0.zip",
+      "source_path": "gaia_project_phoenix_v1_0/05_architecture/diagram_provenance.md",
+      "source_sha256": "4ec96acf873eb675366933c297ede327596cb1f067a7d9e8538d727a399bcaca",
+      "source_blob_sha": "6348c62b2225969163e0d44e58e07973faf3f1d1",
+      "transformation": "text copied unchanged"
+    },
+    {
+      "target_path": "architecture/portable_architecture.mmd",
+      "source_archive": "gaia_project_phoenix_v1_1/00_sources/gaia_project_phoenix_v1_0.zip",
+      "source_path": "gaia_project_phoenix_v1_0/05_architecture/portable_architecture.mmd",
+      "source_sha256": "6cf5dc8de56ef33da7fec4b2beb2a7bdbba63ed6e8925372974e7ef46dc3740c",
+      "source_blob_sha": "1b03bd3c6834ffc6680a5671775e1d75d0fae435",
+      "transformation": "text copied unchanged"
+    },
+    {
+      "target_path": "architecture/voting_workflow.mmd",
+      "source_archive": "gaia_project_phoenix_v1_1/00_sources/gaia_project_phoenix_v1_0.zip",
+      "source_path": "gaia_project_phoenix_v1_0/05_architecture/voting_workflow.mmd",
+      "source_sha256": "5aee70c9c9b1374144c22a5d3972ca1b45846ff5ce2ce52040ac7188f0dba0cb",
+      "source_blob_sha": "f10dcb23fc203ada5e826733d084da84bde7d3fd",
+      "transformation": "text copied unchanged"
+    },
+    {
+      "target_path": "governance/history/amendment_001_original.txt",
+      "source_archive": "gaia_project_phoenix_v1_1/00_sources/gaia_project_phoenix_v1_0.zip",
+      "source_path": "gaia_project_phoenix_v1_0/07_historical_archive/governance_versions/amendment_001_original.txt",
+      "source_sha256": "b2a88356ff0d7743566dee7a701c4bde0b603a8fc650b2abd9d736210dc31e65",
+      "source_blob_sha": "d56023e7b82c06b61694edb499e71f4b29215260",
+      "transformation": "text copied unchanged"
+    },
+    {
+      "target_path": "governance/history/amendment_002_original.txt",
+      "source_archive": "gaia_project_phoenix_v1_1/00_sources/gaia_project_phoenix_v1_0.zip",
+      "source_path": "gaia_project_phoenix_v1_0/07_historical_archive/governance_versions/amendment_002_original.txt",
+      "source_sha256": "0a454a42ce513f5f3dc9d11a6bb7601580e955342bbebb5102d20d0672cd0678",
+      "source_blob_sha": "843dfa6e47d372ce72802b21b205bb311ae582fd",
+      "transformation": "text copied unchanged"
+    },
+    {
+      "target_path": "governance/history/gaia_constitution_original.txt",
+      "source_archive": "gaia_project_phoenix_v1_1/00_sources/gaia_project_phoenix_v1_0.zip",
+      "source_path": "gaia_project_phoenix_v1_0/07_historical_archive/governance_versions/gaia_constitution_original.txt",
+      "source_sha256": "d0fe94f0af765135dfc5cd252688afeac060de6f0cac226306fd04f4fb897857",
+      "source_blob_sha": "b0af528ad8899d024522eeb3102750a77db5520c",
+      "transformation": "text copied unchanged"
+    },
+    {
+      "target_path": "governance/history/gap_analysis_original.txt",
+      "source_archive": "gaia_project_phoenix_v1_1/00_sources/gaia_project_phoenix_v1_0.zip",
+      "source_path": "gaia_project_phoenix_v1_0/07_historical_archive/governance_versions/gap_analysis_original.txt",
+      "source_sha256": "276f70a4ed59a8780c95503d4e153573e3d75106553f8148fe31c8c604ff63fd",
+      "source_blob_sha": "c2a359652f06fd4d439e36935dbd0669f655c4d3",
+      "transformation": "text copied unchanged"
+    },
+    {
+      "target_path": "governance/history/phase_ii_status_original.txt",
+      "source_archive": "gaia_project_phoenix_v1_1/00_sources/gaia_project_phoenix_v1_0.zip",
+      "source_path": "gaia_project_phoenix_v1_0/07_historical_archive/governance_versions/phase_ii_status_original.txt",
+      "source_sha256": "391548cf511f42b098d979be15b1e0f2a4423580edeb014bd0d6fff82f6ecf1a",
+      "source_blob_sha": "d2b32e2f5c126ade4956c50418e1a14bb9950fa7",
+      "transformation": "text copied unchanged"
+    },
+    {
+      "target_path": "governance/history/ratification_questions_original.txt",
+      "source_archive": "gaia_project_phoenix_v1_1/00_sources/gaia_project_phoenix_v1_0.zip",
+      "source_path": "gaia_project_phoenix_v1_0/07_historical_archive/governance_versions/ratification_questions_original.txt",
+      "source_sha256": "37357eab2e6e914bb32893e9f087cef279b452763d6a837dbc42f1fe135f7df7",
+      "source_blob_sha": "247d69cc19391aa342777b0423ccede04246eb9e",
+      "transformation": "text copied unchanged"
+    },
+    {
+      "target_path": "governance/history/voting_constitution_original.txt",
+      "source_archive": "gaia_project_phoenix_v1_1/00_sources/gaia_project_phoenix_v1_0.zip",
+      "source_path": "gaia_project_phoenix_v1_0/07_historical_archive/governance_versions/voting_constitution_original.txt",
+      "source_sha256": "8e8b6570130f8953910c9243b2159ab0887ff842e6fa4446f02f0bd8211e0d6c",
+      "source_blob_sha": "52189b862807f0043f6a41d06d95fe43c5764981",
+      "transformation": "text copied unchanged"
+    },
+    {
+      "target_path": "governance/authorization_audit.md",
+      "source_archive": "gaia_project_phoenix_v1_1",
+      "source_path": "gaia_project_phoenix_v1_1/00_sources/recovered_governance/authorization_audit.md",
+      "source_sha256": "01d05a88b52d09860833a9ff92563769f3b588992d0ba9ebe3c35326dd7cd2b5",
+      "source_blob_sha": "9b6e37290e5e91085c040d802161732e0d426693",
+      "transformation": "text copied unchanged"
+    },
+    {
+      "target_path": "methodologies/philosophical_reference_inventory.json",
+      "source_archive": "gaia_project_phoenix_v1_1",
+      "source_path": "gaia_project_phoenix_v1_1/00_sources/philosophical_reference_inventory.json",
+      "source_sha256": "6ec3807a92211f6f25d9affbcf3fc211ec98482d80dc194cc87a5a4d21586b56",
+      "source_blob_sha": "a27cf647c00223839a85d32cc3183752b2821f31",
+      "transformation": "text copied unchanged"
+    }
+  ],
+  "adapted_files": [
+    {
+      "target_path": "foundation/founding_statement.md",
+      "transformation": "new repository-scoped index, excerpt, or handoff; not an unchanged source copy"
+    },
+    {
+      "target_path": "evaluation/acceptance_plan.md",
+      "transformation": "new repository-scoped index, excerpt, or handoff; not an unchanged source copy"
+    },
+    {
+      "target_path": "protocols/README.md",
+      "transformation": "new repository-scoped index, excerpt, or handoff; not an unchanged source copy"
+    },
+    {
+      "target_path": "governance/history/README.md",
+      "transformation": "new repository-scoped index, excerpt, or handoff; not an unchanged source copy"
+    },
+    {
+      "target_path": "architecture/README.md",
+      "transformation": "new repository-scoped index, excerpt, or handoff; not an unchanged source copy"
+    },
+    {
+      "target_path": "foundation/recovery_runbook.md",
+      "transformation": "new repository-scoped index, excerpt, or handoff; not an unchanged source copy"
+    },
+    {
+      "target_path": "provenance/coverage.md",
+      "transformation": "new repository-scoped index, excerpt, or handoff; not an unchanged source copy"
+    },
+    {
+      "target_path": "governance/decision_register.json",
+      "transformation": "19 complete source decision records selected unchanged; new container and historical scope statement",
+      "source_path": "gaia_project_phoenix_v1_1/02_governance/decision_register.json",
+      "source_blob_sha": "07dd810b641fefc89420f72e1382770a3b0097e3"
+    }
+  ],
+  "runtime_validation": "not performed",
+  "updated_navigation_files": [
+    "README.md",
+    "foundation/README.md",
+    "governance/README.md",
+    "methodologies/README.md"
+  ],
+  "original_pr_source_imports_verified_against_uploaded_archive": 18
+}

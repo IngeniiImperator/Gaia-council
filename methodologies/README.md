@@ -14,3 +14,5 @@ This index records existing references and explored methodologies, without chang
 | NIST SP 2400-101.IPD | Candidate risk framework under deferred review [issue #3](https://github.com/IngeniiImperator/Gaia-council/issues/3); not selected or ratified |
 
 Source texts of the books were not recovered and are not copied. A future methodology crosswalk should distinguish original principles, Gaia interpretations, engineering requirements, and evidence of verification. No doctrine is amended here.
+
+The [original philosophical reference inventory](philosophical_reference_inventory.json) preserves title, attribution, historical source locators, and recovery status.

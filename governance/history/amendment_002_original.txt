@@ -1,0 +1,27 @@
+GAIA COUNCIL — CONSTITUTIONAL AMENDMENT 002
+
+Subject: Universal Seven-Eighths Supermajority
+
+Date: December 9, 2026
+
+Authority: Human directive
+
+    All formal Gaia Council votes shall require a minimum affirmative approval of seven-eighths (7/8), equivalent to 87.5% of the total authorized Council membership.
+
+    Every Council member, including Gaia, shall possess one equal vote.
+
+    Required affirmative votes shall be calculated as:
+
+    Required votes = ceiling(total authorized membership × 7/8).
+
+    Abstentions, absences, invalid votes, and opposition shall not reduce the total membership denominator.
+
+    No executive privilege, emergency exception, or temporary suspension shall lower the voting threshold.
+
+    Formal ethical, legal, safety, and security objections shall remain subject to mandatory review.
+
+    Constitutional amendments, membership changes, and consequential external actions shall additionally require explicit human authorization.
+
+    This amendment supersedes Amendment 001 and all previous references to an 85% minimum voting threshold.
+
+End of Amendment 002.

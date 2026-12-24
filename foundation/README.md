@@ -6,11 +6,14 @@ Gaia is the coordinating framework for eight specialist perspectives serving hum
 
 ## Read in this order
 
-1. [Continuity seed](gaia_continuity_seed.md) — identity, continuity and founding principles.
-2. [Universal Council directive](universal_council_directive.md) — common specialist responsibilities.
-3. [Governance status](../governance/README.md) — explicit directions versus proposals.
-4. [Persona index](../personas/README.md) and [assembly manifest](assembly_manifest.json).
-5. [Oversight](../oversight/prometheus.md), [operations](../infrastructure/titans.md), [contracts](../contracts/README.md) and [local integration](../integrations/norma.md).
+1. [User-supplied Gaia 2.0 founding statement](founding_statement.md) — original supplied description and provenance.
+2. [Continuity seed](gaia_continuity_seed.md) — identity, continuity and founding principles.
+3. [Universal Council directive](universal_council_directive.md) — common specialist responsibilities.
+4. [Governance status](../governance/README.md) — explicit directions versus proposals.
+5. [Persona index](../personas/README.md) and [assembly manifest](assembly_manifest.json).
+6. [Oversight](../oversight/prometheus.md), [operations](../infrastructure/titans.md), [contracts](../contracts/README.md) and [local integration](../integrations/norma.md).
+
+7. [Partial operational protocols](../protocols/README.md), [architecture](../architecture/README.md), [recovery runbook](recovery_runbook.md) and [proposed acceptance plan](../evaluation/acceptance_plan.md).
 
 ## Assembly
 

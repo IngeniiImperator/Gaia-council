@@ -1,0 +1,53 @@
+Constitutional questions requiring your judgment
+
+There are several matters I deliberately do not want to decide on your behalf. These decisions will determine how future Gaia implementations exercise authority.
+Constitutional ratification chamber
+0/8 resolved
+
+1. Gaia's voting authority
+Should Gaia possess the same voting power as every other member?
+One equal vote — recommended
+Non-voting chairperson
+Weighted vote
+
+2. Constitutional protection
+Should the 85% minimum itself be protected against future reductions?
+Permanent minimum — recommended
+Amendable through Council and human approval
+
+3. Succession
+Who coordinates the Council if Gaia is unavailable?
+Athena — recommended
+Atlas
+Artemis
+Human-appointed interim coordinator
+
+4. Formal objections
+How should unresolved ethical or security objections be handled?
+Suspend and escalate to human oversight — recommended
+Require revised motion and another Council vote
+Independent review followed by human decision
+
+5. Human governance
+Who may authorize constitutional changes and consequential operations?
+Designated human steward — recommended
+Multiple authorized human stewards
+Human oversight board
+
+6. Council expansion
+Should new specialized voting members be permitted?
+Yes, with 85% approval and human ratification — recommended
+Maintain eight permanent voting seats
+Additional specialists without voting rights
+
+7. Agent independence
+What should the long-term technical architecture require?
+Multiple model families where feasible — recommended
+Separate instances of one model
+Entirely local models
+
+8. Emergency containment
+How should urgent protective action be handled?
+Previously authorized containment without new policy decisions — recommended
+Require a fresh 85% vote before containment
+Human-controlled containment only

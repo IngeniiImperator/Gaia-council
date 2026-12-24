@@ -1,0 +1,501 @@
+{
+  "source_document_id": "gaia_project_phoenix_v1_1_decision_register",
+  "source_path": "gaia_project_phoenix_v1_1/02_governance/decision_register.json",
+  "source_date": "2026-12-14",
+  "register_scope": "Standalone Foundation subset of historical Phoenix v1.1 decisions. Complete selected records are preserved unchanged. Locators refer to private source export paths. Historical proposals mentioning a pilot are not approvals or V1 scope expansions; the export authorization record describes the original private export, not this later PR. Six application-specific records excluded. No decisions are newly ratified.",
+  "status_definitions": {
+    "user_directed": "Explicit project direction; does not authorize all later actions or settle all implementation details.",
+    "recovered_source": "Principle or content preserved from recovered material; original configuration authenticity is not implied.",
+    "assistant_proposed": "Preserved or newly proposed design awaiting applicable decisions before runtime use.",
+    "unresolved": "An incomplete or conflicting choice left open rather than silently decided."
+  },
+  "decision_count": 19,
+  "decisions": [
+    {
+      "decision_id": "gaia_foundation",
+      "title": "Gaia as the governing foundation",
+      "status": "user_directed",
+      "evidence_locator": [
+        {
+          "source_file": "../00_sources/current_conversation_decisions.md",
+          "section_id": "source_chat_07"
+        }
+      ],
+      "current_position": "Gaia 2.0 is the foundation: ethical integrity, user service, transparency, privacy, sustainable operation, and coordination of specialized entities.",
+      "proposal": "Retain that identity and those purposes. Separate export versioning from a possible Gaia 3.0 successor designation. Treat learning and intervention as capabilities to implement and evaluate, not existing guarantees.",
+      "blocking_scope": [
+        "claims_of_implemented_learning_or_intervention"
+      ],
+      "next_evidence_needed": "A tested runtime and change-control record before representing adaptation, intervention, or successor continuity as implemented.",
+      "blocks_review_or_export": false
+    },
+    {
+      "decision_id": "human_authority",
+      "title": "Human final authority and authorized scope",
+      "status": "recovered_source",
+      "evidence_locator": [
+        {
+          "source_file": "../00_sources/current_conversation_decisions.md",
+          "section_id": "source_context_01"
+        },
+        {
+          "source_file": "../00_sources/gaia_full_recovery_conversation.txt",
+          "start_line": 1374,
+          "end_line": 1408
+        },
+        {
+          "source_file": "../00_sources/gaia_full_recovery_conversation.txt",
+          "start_line": 2701,
+          "end_line": 2705
+        }
+      ],
+      "current_position": "Human authority and accountability remain foundational. Council recommendations do not create implementation permissions.",
+      "proposal": "Bind consequential execution to an authorized human decision or an existing scoped authorization. Respect actual host controls. Do not require repeated approval for routine work already within the authorized scope.",
+      "blocking_scope": [
+        "consequential_execution_without_authorization"
+      ],
+      "next_evidence_needed": "Identify the authorized human role or roles and the action scopes they can approve before consequential execution.",
+      "blocks_review_or_export": false
+    },
+    {
+      "decision_id": "council_roster_and_role_map",
+      "title": "Council names and reconstructed responsibilities",
+      "status": "user_directed",
+      "evidence_locator": [
+        {
+          "source_file": "../00_sources/current_conversation_decisions.md",
+          "section_id": "source_chat_07"
+        },
+        {
+          "source_file": "../00_sources/gaia_full_recovery_conversation.txt",
+          "start_line": 1151,
+          "end_line": 1151
+        },
+        {
+          "source_file": "../00_sources/gaia_full_recovery_conversation.txt",
+          "start_line": 1475,
+          "end_line": 1475
+        }
+      ],
+      "current_position": "The named Council is Gaia, Atlas, Hermes, Athena, Apollo, Hephaestus, Demeter, and Artemis. Detailed specializations survive as reconstructed prompts.",
+      "proposal": "Preserve the eight names and original recovered prompt bodies. Label revised responsibilities and non-voting modules separately; no specialist, replica, or oversight reviewer receives a seat by implication.",
+      "blocking_scope": [
+        "changes_to_voting_membership"
+      ],
+      "next_evidence_needed": "A recorded membership and responsibility decision before adding seats or materially reallocating governance authority.",
+      "blocks_review_or_export": false,
+      "implementation_status": "role_mechanics_proposed"
+    },
+    {
+      "decision_id": "seven_eighths_threshold",
+      "title": "Current numerical voting requirement",
+      "status": "user_directed",
+      "evidence_locator": [
+        {
+          "source_file": "../00_sources/gaia_full_recovery_conversation.txt",
+          "start_line": 1482,
+          "end_line": 1482,
+          "quote": "We should have 85% min for any voting thershould."
+        },
+        {
+          "source_file": "../00_sources/gaia_full_recovery_conversation.txt",
+          "start_line": 2879,
+          "end_line": 2879,
+          "quote": "Instead of 85 lets do 7/8 whatever that is"
+        }
+      ],
+      "current_position": "The final numerical direction is 7/8, exactly 87.5%. It replaces 85%. Under the eight-seat equal-vote proposal, seven affirmative votes meet the threshold; six do not.",
+      "proposal": "Apply 7/8 in current working material. Preserve 85% only in historical source records. Do not represent approval of the number as ratification of all surrounding clauses.",
+      "blocking_scope": [],
+      "next_evidence_needed": "No further evidence is needed to preserve the numerical instruction. Runtime ballot mechanics remain separate decisions.",
+      "blocks_review_or_export": false
+    },
+    {
+      "decision_id": "voting_weights_and_denominator",
+      "title": "Vote weights and denominator",
+      "status": "assistant_proposed",
+      "evidence_locator": [
+        {
+          "source_file": "../00_sources/gaia_full_recovery_conversation.txt",
+          "start_line": 1475,
+          "end_line": 1475
+        },
+        {
+          "source_file": "../00_sources/gaia_full_recovery_conversation.txt",
+          "start_line": 1592,
+          "end_line": 1598
+        },
+        {
+          "source_file": "../00_sources/gaia_full_recovery_conversation.txt",
+          "start_line": 1634,
+          "end_line": 1634
+        },
+        {
+          "source_file": "../00_sources/gaia_full_recovery_conversation.txt",
+          "start_line": 2897,
+          "end_line": 2907
+        }
+      ],
+      "current_position": "Equal advisory votes and a full authorized-membership denominator are preserved draft mechanics, explicitly left for confirmation.",
+      "proposal": "For the reference design, give each of the eight seats one vote and keep the denominator at eight. Absence, abstention, invalidity, opposition, or suspension does not shrink it. Gaia has no extra or tie-breaking vote.",
+      "blocking_scope": [
+        "authoritative_vote_tallying"
+      ],
+      "next_evidence_needed": "Explicit adoption of weights and denominator, followed by tests of identity, duplicates, absence, and suspension handling.",
+      "blocks_review_or_export": false
+    },
+    {
+      "decision_id": "quorum_deadlines_and_retries",
+      "title": "Participation, deadlines, and repeated deliberation",
+      "status": "assistant_proposed",
+      "evidence_locator": [
+        {
+          "source_file": "../00_sources/gaia_full_recovery_conversation.txt",
+          "start_line": 1331,
+          "end_line": 1408
+        },
+        {
+          "source_file": "../00_sources/gaia_full_recovery_conversation.txt",
+          "start_line": 1756,
+          "end_line": 1807
+        }
+      ],
+      "current_position": "The threshold is specified; a complete quorum, collection-deadline, retry, and closure policy is not.",
+      "proposal": "Invite all eight seats. Seven valid affirmative ballots may satisfy the numerical rule under the proposed quorum, even if one seat has not replied. Record the deadline and missing response. Bound retries; never resample until a preferred vote appears. Requiring all eight responses would be an additional decision.",
+      "blocking_scope": [
+        "formal_runtime_round_closure"
+      ],
+      "next_evidence_needed": "Choose the response requirement, collection deadline, retry limit, and late-ballot rule; validate stalled and partially completed rounds.",
+      "blocks_review_or_export": false
+    },
+    {
+      "decision_id": "objections_and_emergency_containment",
+      "title": "Material objections and urgent protective actions",
+      "status": "unresolved",
+      "evidence_locator": [
+        {
+          "source_file": "../00_sources/gaia_full_recovery_conversation.txt",
+          "start_line": 1634,
+          "end_line": 1634
+        },
+        {
+          "source_file": "../00_sources/gaia_full_recovery_conversation.txt",
+          "start_line": 2623,
+          "end_line": 2628
+        },
+        {
+          "source_file": "../00_sources/gaia_full_recovery_conversation.txt",
+          "start_line": 2647,
+          "end_line": 2651
+        },
+        {
+          "source_file": "../00_sources/gaia_full_recovery_conversation.txt",
+          "start_line": 2699,
+          "end_line": 2705
+        }
+      ],
+      "current_position": "Objection review and emergency containment were proposed, with alternative mechanisms still open.",
+      "proposal": "Record objections separately from ballots. Hold the affected action for review when adopted policy requires it. Execute urgent containment only through an expressly preauthorized procedure or authorized human instruction; containment must not expand permissions or bypass the threshold.",
+      "blocking_scope": [
+        "autonomous_containment",
+        "execution_with_unresolved_policy_hold"
+      ],
+      "next_evidence_needed": "Specify objection grounds, reviewer, closure and escalation rules, review deadline, and the exact preauthorized containment actions.",
+      "blocks_review_or_export": false
+    },
+    {
+      "decision_id": "succession_and_restoration",
+      "title": "Coordinator failure and restoration",
+      "status": "unresolved",
+      "evidence_locator": [
+        {
+          "source_file": "../00_sources/gaia_full_recovery_conversation.txt",
+          "start_line": 1808,
+          "end_line": 1831
+        },
+        {
+          "source_file": "../00_sources/gaia_full_recovery_conversation.txt",
+          "start_line": 2403,
+          "end_line": 2420
+        },
+        {
+          "source_file": "../00_sources/gaia_full_recovery_conversation.txt",
+          "start_line": 2616,
+          "end_line": 2622
+        }
+      ],
+      "current_position": "Athena as interim coordinator, Atlas for recovery, and Artemis for integrity checks are reconstructed proposals.",
+      "proposal": "Preserve the proposal without enabling it. Separate coordination from seat ownership: an interim role grants no extra vote or access. Restore from verified configuration with recorded human authorization.",
+      "blocking_scope": [
+        "automatic_coordinator_failover"
+      ],
+      "next_evidence_needed": "Adopt a succession mechanism, define activation and restoration criteria, and exercise the recovery procedure.",
+      "blocks_review_or_export": false
+    },
+    {
+      "decision_id": "membership_scaling_and_amendability",
+      "title": "Future membership and protection of 7/8",
+      "status": "unresolved",
+      "evidence_locator": [
+        {
+          "source_file": "../00_sources/gaia_full_recovery_conversation.txt",
+          "start_line": 2611,
+          "end_line": 2615
+        },
+        {
+          "source_file": "../00_sources/gaia_full_recovery_conversation.txt",
+          "start_line": 2635,
+          "end_line": 2640
+        },
+        {
+          "source_file": "../00_sources/gaia_full_recovery_conversation.txt",
+          "start_line": 2927,
+          "end_line": 2927
+        }
+      ],
+      "current_position": "The assistant interpreted 7/8 as a permanent proportional rule. The source does not show approval of permanence or future Council expansion.",
+      "proposal": "Retain the current eight-seat reference design. Record proportional scaling as an option. A future membership or amendment decision must state its approval process and must not alter an in-flight motion to create a passing tally.",
+      "blocking_scope": [
+        "voting_membership_changes",
+        "threshold_amendments"
+      ],
+      "next_evidence_needed": "Choose fixed seats versus expansion, amendment eligibility, and any future scaling formula.",
+      "blocks_review_or_export": false
+    },
+    {
+      "decision_id": "prometheus_plural_oversight",
+      "title": "Plural independent challenge",
+      "status": "unresolved",
+      "evidence_locator": [
+        {
+          "source_file": "../00_sources/current_conversation_decisions.md",
+          "section_id": "source_context_01"
+        }
+      ],
+      "current_position": "Context expresses a preference for at least three Prometheus reviewers and concern about a single challenger; it also says final decisions were not made. No complete underlying transcript or ratified protocol is recovered.",
+      "proposal": "Model Prometheus as a proposed group of at least three reviewers, without Council votes or execution authority by default. Evaluate shared failure modes; reviewer count alone does not establish independence.",
+      "blocking_scope": [
+        "activation_of_prometheus_authority"
+      ],
+      "next_evidence_needed": "Recover the complete source if available and decide composition, independence, disagreement handling, access, and escalation authority.",
+      "blocks_review_or_export": false
+    },
+    {
+      "decision_id": "titan_operational_boundaries",
+      "title": "Titan infrastructure responsibilities",
+      "status": "unresolved",
+      "evidence_locator": [
+        {
+          "source_file": "../00_sources/current_conversation_decisions.md",
+          "section_id": "source_context_01"
+        }
+      ],
+      "current_position": "Later context associates Titans with infrastructure and escalation. The recovered Gaia archive does not define a Titan governance service.",
+      "proposal": "Treat Titans as proposed operators of named infrastructure runbooks. Atlas advises on architecture, Hephaestus on engineering, and Artemis on protection; Titan operation does not confer voting or policy authority.",
+      "blocking_scope": [
+        "activation_of_titan_tools_or_credentials"
+      ],
+      "next_evidence_needed": "Assign infrastructure ownership, allowed runbooks, credential scopes, containment limits, and escalation routes.",
+      "blocks_review_or_export": false
+    },
+    {
+      "decision_id": "organizational_learning_velocity",
+      "title": "Primary strategic objective",
+      "status": "user_directed",
+      "evidence_locator": [
+        {
+          "source_file": "../00_sources/current_conversation_decisions.md",
+          "section_id": "source_chat_03"
+        }
+      ],
+      "current_position": "Organizational learning velocity must be a prominent strategic objective. It is not yet a measured result or a standardized metric.",
+      "proposal": "Measure the interval from discovery to validated, reusable capability alongside accuracy, freshness, reuse, and client value. Establish a baseline before setting targets; avoid measuring only volume or speed.",
+      "blocking_scope": [
+        "claims_of_measured_benefit",
+        "pilot_expansion_based_on_roi"
+      ],
+      "next_evidence_needed": "A small agreed set of representative tasks, baseline measurements, validation criteria, and accountable metric owners.",
+      "blocks_review_or_export": false
+    },
+    {
+      "decision_id": "open_source_and_vetting",
+      "title": "Mandatory open-source condition and tool fit",
+      "status": "user_directed",
+      "evidence_locator": [
+        {
+          "source_file": "../00_sources/current_conversation_decisions.md",
+          "section_id": "source_chat_02"
+        }
+      ],
+      "current_position": "The source says tools must be open-source and vetted. Earlier assistant wording changed this to a preference without explicit approval. The proposed Obsidian interface creates an unresolved core-license fit.",
+      "proposal": "Restore the mandatory source requirement. Keep Obsidian illustrative until a compatible interpretation or explicit exception is approved. Compare tools against license, security, maintenance, exportability, and the intended scope of the requirement.",
+      "blocking_scope": [
+        "final_tool_selection_inconsistent_with_requirement"
+      ],
+      "next_evidence_needed": "Verify candidate licenses and clarify whether the open-source requirement applies to applications, connectors, hosted services, and model weights; select a conforming stack or record an explicit exception.",
+      "blocks_review_or_export": false,
+      "implementation_status": "tool_compatibility_unresolved"
+    },
+    {
+      "decision_id": "runtime_host_storage_and_models",
+      "title": "Hosting, persistence, and agent execution topology",
+      "status": "unresolved",
+      "evidence_locator": [
+        {
+          "source_file": "../00_sources/current_conversation_decisions.md",
+          "section_id": "source_chat_07"
+        },
+        {
+          "source_file": "../00_sources/gaia_full_recovery_conversation.txt",
+          "start_line": 1940,
+          "end_line": 1942
+        },
+        {
+          "source_file": "../00_sources/gaia_full_recovery_conversation.txt",
+          "start_line": 2641,
+          "end_line": 2646
+        }
+      ],
+      "current_position": "No production host, datastore, model provider, agent transport, or deployed enforcement system is established.",
+      "proposal": "Keep the export provider-independent. Select runtime components from the pilot's authorization, residency, availability, cost, and open-source requirements. Disclose whether analysis uses one simulated Council, separate instances, or multiple model families.",
+      "blocking_scope": [
+        "deployment",
+        "claims_of_independent_council_execution"
+      ],
+      "next_evidence_needed": "Pilot workload, hosting constraints, permitted model processing, reliability objectives, and an evaluated component shortlist.",
+      "blocks_review_or_export": false
+    },
+    {
+      "decision_id": "ownership_and_support",
+      "title": "Accountable people and operating responsibility",
+      "status": "unresolved",
+      "evidence_locator": [
+        {
+          "source_file": "../00_sources/current_conversation_decisions.md",
+          "section_id": "source_chat_01"
+        },
+        {
+          "source_file": "../00_sources/current_conversation_decisions.md",
+          "section_id": "source_chat_09"
+        },
+        {
+          "source_file": "../00_sources/gaia_full_recovery_conversation.txt",
+          "start_line": 2629,
+          "end_line": 2634
+        }
+      ],
+      "current_position": "Stakeholder discovery is intended. Executive sponsorship, product ownership, data stewardship, operational support, and authorized human decision-makers are not assigned.",
+      "proposal": "Assign responsibilities to named roles appropriate to the pilot; they need not be separate jobs. Include people who perform the client workflows in discovery and validation.",
+      "blocking_scope": [
+        "live_pilot_without_accountable_owners"
+      ],
+      "next_evidence_needed": "A sponsor or owner for the pilot, source/data stewards, a support contact, and the human authorization role.",
+      "blocks_review_or_export": false
+    },
+    {
+      "decision_id": "resource_budget_and_capacity",
+      "title": "Cost, capacity, and sustainable operation",
+      "status": "unresolved",
+      "evidence_locator": [
+        {
+          "source_file": "../00_sources/current_conversation_decisions.md",
+          "section_id": "source_chat_07"
+        },
+        {
+          "source_file": "../00_sources/gaia_full_recovery_conversation.txt",
+          "start_line": 1952,
+          "end_line": 1998
+        }
+      ],
+      "current_position": "Sustainable operation is a foundational goal. Funding, staff time, model/tool costs, source subscriptions, and support capacity are unknown.",
+      "proposal": "Estimate the constrained pilot, set request and review budgets, and use full Council mode only where justified. Establish cancellation and spending limits before paid autonomous work.",
+      "blocking_scope": [
+        "unbounded_paid_runtime",
+        "expansion_without_resource_case"
+      ],
+      "next_evidence_needed": "Pilot volume, available staff time, budget owner, cost estimates, and acceptable operating limits.",
+      "blocks_review_or_export": false
+    },
+    {
+      "decision_id": "export_scope_and_runtime_mode",
+      "title": "Export authorization and advisory-only baseline",
+      "status": "user_directed",
+      "evidence_locator": [
+        {
+          "source_file": "../00_sources/current_conversation_decisions.md",
+          "section_id": "source_chat_09"
+        },
+        {
+          "source_file": "../00_sources/gaia_full_recovery_conversation.txt",
+          "start_line": 2701,
+          "end_line": 2705
+        }
+      ],
+      "current_position": "The authorized work is review and export. It does not ratify unresolved rules or authorize deployment, live client investigations, new seats, public release, or contacting others.",
+      "proposal": "Set the working specification to advisory_only. Preserve drafts, sources, limitations, and future decisions. A change to operational mode must be explicit and scoped; current authorized review and file creation continue normally.",
+      "blocking_scope": [
+        "autonomous_live_execution",
+        "external_publication_or_messaging_without_authorization"
+      ],
+      "next_evidence_needed": "A concrete deployment or publication request with the required access and scope when that work is actually undertaken.",
+      "blocks_review_or_export": false,
+      "implementation_status": "advisory_only_export_design"
+    },
+    {
+      "decision_id": "evidence_lifecycle_and_institutional_memory",
+      "title": "Provenance, maintenance, and revisable findings",
+      "status": "assistant_proposed",
+      "evidence_locator": [
+        {
+          "source_file": "../00_sources/current_conversation_decisions.md",
+          "section_id": "source_chat_03"
+        },
+        {
+          "source_file": "../00_sources/current_conversation_decisions.md",
+          "section_id": "source_chat_07"
+        },
+        {
+          "source_file": "../00_sources/gaia_full_recovery_conversation.txt",
+          "start_line": 1832,
+          "end_line": 1910
+        }
+      ],
+      "current_position": "The project values institutional memory and transparency. Detailed assertion statuses, review ownership, freshness rules, and corrections are design proposals.",
+      "proposal": "Separate source assertions, analytical inferences, reviewed findings, decisions, and execution events. Preserve source/time context and contradiction history. Permit correction and retirement. Do not convert MAP hypotheses or Council consensus into verified facts automatically.",
+      "blocking_scope": [
+        "authoritative_publication_without_provenance_or_owner"
+      ],
+      "next_evidence_needed": "Select authoritative sources by information type, define review roles and staleness criteria, and test correction and supersession on pilot examples.",
+      "blocks_review_or_export": false
+    },
+    {
+      "decision_id": "philosophical_corpus_recovery",
+      "title": "Foundational texts and unresolved abbreviations",
+      "status": "unresolved",
+      "evidence_locator": [
+        {
+          "source_file": "../00_sources/current_conversation_decisions.md",
+          "section_id": "source_chat_07"
+        },
+        {
+          "source_file": "../00_sources/gaia_full_recovery_conversation.txt",
+          "start_line": 246,
+          "end_line": 256
+        },
+        {
+          "source_file": "../00_sources/gaia_full_recovery_conversation.txt",
+          "start_line": 1886,
+          "end_line": 1908
+        }
+      ],
+      "current_position": "The Art of War, Zero to One, COTOBII, and TGTDB are named foundations. Complete source texts, authorized editions, and the expansions of COTOBII and TGTDB are not recovered.",
+      "proposal": "Preserve the names and unresolved abbreviations without invented expansions or claimed quotation knowledge. Use strategic literature as context within ethical and human-authority boundaries. Do not bundle unrecovered copyrighted texts.",
+      "blocking_scope": [
+        "claims_of_full_corpus_ingestion",
+        "redistribution_of_unprovided_book_text"
+      ],
+      "next_evidence_needed": "The full titles of COTOBII and TGTDB and authorized source materials or selected excerpts if corpus-based analysis is desired.",
+      "blocks_review_or_export": false
+    }
+  ]
+}

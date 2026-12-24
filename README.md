@@ -19,6 +19,9 @@ This is the first standalone repository baseline for Gaia 2.0 recovered through 
 - [Methodology and reference inventory](methodologies/README.md)
 - [Local Norma integration boundary](integrations/norma.md)
 - [Research index](research/README.md)
-- [Source provenance](provenance/source_manifest.json)
+- [Recovered operational protocols](protocols/README.md) and [conceptual architecture](architecture/README.md)
+- [Historical governance records](governance/history/README.md) and [decision register](governance/decision_register.json)
+- [Proposed behavioral acceptance plan](evaluation/acceptance_plan.md) and [recovery runbook](foundation/recovery_runbook.md)
+- [Source provenance and coverage](provenance/coverage.md)
 
 **Operator next action:** Review this baseline and record corrections against the pull request. Merge only after the owner is satisfied that it represents V1. Subsequent amendments and their evidence belong to separate motions. This proposal does not authorize any hardware experiments.
