@@ -1,0 +1,153 @@
+{
+  "foundation_version": "1.0.0-proposed",
+  "source_status": "reconstructed_source_derived_phoenix_v1_1",
+  "copied_files": [
+    {
+      "target_path": "personas/gaia.md",
+      "source_repository": "IngeniiImperator/norma-agent",
+      "source_path": "resources/gaia_project_phoenix_v1_1/00_sources/recovered_prompts/gaia_orchestration.md",
+      "source_blob_sha": "8c3145e32e06b28266b04d015fd46599dfc00596",
+      "transformation": "text copied unchanged"
+    },
+    {
+      "target_path": "personas/atlas.md",
+      "source_repository": "IngeniiImperator/norma-agent",
+      "source_path": "resources/gaia_project_phoenix_v1_1/00_sources/recovered_prompts/atlas.md",
+      "source_blob_sha": "483fd33a47198f9ef6ded1ee0ed7561fb9845589",
+      "transformation": "text copied unchanged"
+    },
+    {
+      "target_path": "personas/hermes.md",
+      "source_repository": "IngeniiImperator/norma-agent",
+      "source_path": "resources/gaia_project_phoenix_v1_1/00_sources/recovered_prompts/hermes.md",
+      "source_blob_sha": "f9276dfd14a7ea031ebe89bb5a9b9beab155966c",
+      "transformation": "text copied unchanged"
+    },
+    {
+      "target_path": "personas/athena.md",
+      "source_repository": "IngeniiImperator/norma-agent",
+      "source_path": "resources/gaia_project_phoenix_v1_1/00_sources/recovered_prompts/athena.md",
+      "source_blob_sha": "f85709538c400428b5aed7fedb146bcd678fc640",
+      "transformation": "text copied unchanged"
+    },
+    {
+      "target_path": "personas/apollo.md",
+      "source_repository": "IngeniiImperator/norma-agent",
+      "source_path": "resources/gaia_project_phoenix_v1_1/00_sources/recovered_prompts/apollo.md",
+      "source_blob_sha": "64fcc7da172582e4b7078b35f9c6411111c6f1c5",
+      "transformation": "text copied unchanged"
+    },
+    {
+      "target_path": "personas/hephaestus.md",
+      "source_repository": "IngeniiImperator/norma-agent",
+      "source_path": "resources/gaia_project_phoenix_v1_1/00_sources/recovered_prompts/hephaestus.md",
+      "source_blob_sha": "97164b4844c79809eff6d13181c6ad506469468d",
+      "transformation": "text copied unchanged"
+    },
+    {
+      "target_path": "personas/demeter.md",
+      "source_repository": "IngeniiImperator/norma-agent",
+      "source_path": "resources/gaia_project_phoenix_v1_1/00_sources/recovered_prompts/demeter.md",
+      "source_blob_sha": "b353c1c17855f7684819d00c37b26edaa61eb3d9",
+      "transformation": "text copied unchanged"
+    },
+    {
+      "target_path": "personas/artemis.md",
+      "source_repository": "IngeniiImperator/norma-agent",
+      "source_path": "resources/gaia_project_phoenix_v1_1/00_sources/recovered_prompts/artemis.md",
+      "source_blob_sha": "fe3bcdbd78b5b5ba044c526dc7058a53731eb04d",
+      "transformation": "text copied unchanged"
+    },
+    {
+      "target_path": "foundation/gaia_continuity_seed.md",
+      "source_repository": "IngeniiImperator/norma-agent",
+      "source_path": "resources/gaia_project_phoenix_v1_1/00_sources/recovered_prompts/gaia_continuity_seed.md",
+      "source_blob_sha": "916a666c7f5dcfc396f48f42186322eca8909467",
+      "transformation": "text copied unchanged"
+    },
+    {
+      "target_path": "foundation/universal_council_directive.md",
+      "source_repository": "IngeniiImperator/norma-agent",
+      "source_path": "resources/gaia_project_phoenix_v1_1/00_sources/recovered_prompts/universal_council_directive.md",
+      "source_blob_sha": "67cb3824485629d7008c49d1737e237003953ada",
+      "transformation": "text copied unchanged"
+    },
+    {
+      "target_path": "governance/gaia_master_constitution.md",
+      "source_repository": "IngeniiImperator/norma-agent",
+      "source_path": "resources/gaia_project_phoenix_v1_1/00_sources/recovered_governance/gaia_master_constitution.md",
+      "source_blob_sha": "1adcda160fdb76aab8285a5499b44bdc484322e6",
+      "transformation": "text copied unchanged"
+    },
+    {
+      "target_path": "governance/voting_constitution.md",
+      "source_repository": "IngeniiImperator/norma-agent",
+      "source_path": "resources/gaia_project_phoenix_v1_1/00_sources/recovered_governance/voting_constitution.md",
+      "source_blob_sha": "03a267b7238bee826057414968c3ecaecf39188b",
+      "transformation": "text copied unchanged"
+    },
+    {
+      "target_path": "governance/seven_eighths_voting_protocol.md",
+      "source_repository": "IngeniiImperator/norma-agent",
+      "source_path": "resources/gaia_project_phoenix_v1_1/00_sources/recovered_governance/seven_eighths_voting_protocol.md",
+      "source_blob_sha": "20f41d702a72d34159dac86668f8a2028e1bf9ff",
+      "transformation": "text copied unchanged"
+    },
+    {
+      "target_path": "contracts/council_ballot.example.json",
+      "source_repository": "IngeniiImperator/norma-agent",
+      "source_path": "resources/gaia_project_phoenix_v1_1/05_contracts/council_ballot.example.json",
+      "source_blob_sha": "d90eb38001eb16acc37d2abc69b6afc4af965ee6",
+      "transformation": "text copied unchanged"
+    },
+    {
+      "target_path": "contracts/council_ballot.schema.json",
+      "source_repository": "IngeniiImperator/norma-agent",
+      "source_path": "resources/gaia_project_phoenix_v1_1/05_contracts/council_ballot.schema.json",
+      "source_blob_sha": "257eab8d9c576c5ea0f60d08fc49c6c095d25277",
+      "transformation": "text copied unchanged"
+    },
+    {
+      "target_path": "contracts/decision_record.example.json",
+      "source_repository": "IngeniiImperator/norma-agent",
+      "source_path": "resources/gaia_project_phoenix_v1_1/05_contracts/decision_record.example.json",
+      "source_blob_sha": "5af3f5a3b2372571f11c8e1a538dd2a94309df06",
+      "transformation": "text copied unchanged"
+    },
+    {
+      "target_path": "contracts/decision_record.schema.json",
+      "source_repository": "IngeniiImperator/norma-agent",
+      "source_path": "resources/gaia_project_phoenix_v1_1/05_contracts/decision_record.schema.json",
+      "source_blob_sha": "1337da759bc1f5fef7218d4cb9365dd0f7cb25e1",
+      "transformation": "text copied unchanged"
+    },
+    {
+      "target_path": "governance/phoenix_governance_protocol.md",
+      "source_repository": "IngeniiImperator/norma-agent",
+      "source_path": "resources/gaia_project_phoenix_v1_1/02_governance/governance_protocol.md",
+      "source_blob_sha": "6808ea888e35d0d80b1a637e5a0b29e938dc83c8",
+      "transformation": "text copied unchanged"
+    }
+  ],
+  "new_documentation_files": [
+    "README.md",
+    "AGENTS.md",
+    "foundation/README.md",
+    "foundation/assembly_manifest.json",
+    "personas/README.md",
+    "governance/README.md",
+    "oversight/prometheus.md",
+    "infrastructure/titans.md",
+    "contracts/README.md",
+    "methodologies/README.md",
+    "integrations/norma.md",
+    "research/README.md",
+    "provenance/source_manifest.json"
+  ],
+  "exclusions": [
+    "Raw historical chats, archives, private organizational knowledge and source configurations not republished.",
+    "Application-specific expanded Knowledge Nexus and Message Analyzer Pro prompts are out of scope for the standalone Council foundation.",
+    "Images and binaries not included in this initial textual baseline. No unavailable source text or role definitions reconstructed further."
+  ],
+  "verification_scope": "Source text and blob identity; no runtime behavior claimed."
+}

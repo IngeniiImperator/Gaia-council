@@ -1,0 +1,119 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:gaia:proposed_contract:council_ballot:0.1.0",
+  "title": "Proposed motion-bound Council ballot",
+  "description": "An advisory ballot bound to a specific motion, evidence snapshot, and policy. It grants no execution authority. Simulated output is not an independently cast vote.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "contract_version": {
+      "const": "0.1.0"
+    },
+    "is_synthetic": {
+      "type": "boolean",
+      "description": "True for synthetic fixtures. This flag must remain true on every example bundled with this export."
+    },
+    "ballot_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 256,
+      "pattern": "^[a-z0-9][a-z0-9_.:-]*$"
+    },
+    "motion_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 256,
+      "pattern": "^[a-z0-9][a-z0-9_.:-]*$"
+    },
+    "motion_revision": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "evidence_snapshot_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 256,
+      "pattern": "^[a-z0-9][a-z0-9_.:-]*$"
+    },
+    "policy_version": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 256,
+      "pattern": "^[a-z0-9][a-z0-9_.:-]*$"
+    },
+    "member_id": {
+      "enum": [
+        "gaia",
+        "atlas",
+        "hermes",
+        "athena",
+        "apollo",
+        "hephaestus",
+        "demeter",
+        "artemis"
+      ]
+    },
+    "deliberation_mode": {
+      "enum": [
+        "simulated",
+        "independent_agent"
+      ],
+      "description": "A declarative mode label. Identity, execution isolation, and independence require runtime evidence."
+    },
+    "response": {
+      "enum": [
+        "approve",
+        "reject",
+        "abstain"
+      ]
+    },
+    "rationale_summary": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 8000
+    },
+    "evidence_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 256,
+        "pattern": "^[a-z0-9][a-z0-9_.:-]*$"
+      },
+      "uniqueItems": true
+    },
+    "submitted_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "RFC 3339 timestamp with an explicit UTC designator or numeric offset. Validate with format checking enabled.",
+      "pattern": "^\\d{4}-(?:0[1-9]|1[0-2])-(?:0[1-9]|[12]\\d|3[01])[Tt](?:[01]\\d|2[0-3]):[0-5]\\d:[0-5]\\d(?:\\.\\d+)?(?:[Zz]|[+-](?:[01]\\d|2[0-3]):[0-5]\\d)$"
+    },
+    "agent_run_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 256,
+      "pattern": "^[a-z0-9][a-z0-9_.:-]*$"
+    },
+    "execution_authority_granted": {
+      "const": false,
+      "description": "No individual ballot, including an approval, authorizes external action."
+    }
+  },
+  "required": [
+    "contract_version",
+    "is_synthetic",
+    "ballot_id",
+    "motion_id",
+    "motion_revision",
+    "evidence_snapshot_id",
+    "policy_version",
+    "member_id",
+    "deliberation_mode",
+    "response",
+    "rationale_summary",
+    "evidence_ids",
+    "submitted_at",
+    "agent_run_id",
+    "execution_authority_granted"
+  ]
+}

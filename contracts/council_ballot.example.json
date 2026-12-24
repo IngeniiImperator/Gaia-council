@@ -1,0 +1,19 @@
+{
+  "contract_version": "0.1.0",
+  "is_synthetic": true,
+  "ballot_id": "synthetic_ballot_001",
+  "motion_id": "synthetic_motion_001",
+  "motion_revision": 1,
+  "evidence_snapshot_id": "synthetic_evidence_snapshot_001",
+  "policy_version": "proposed_policy_v0_1",
+  "member_id": "apollo",
+  "deliberation_mode": "simulated",
+  "response": "abstain",
+  "rationale_summary": "Synthetic format example. No Council member was executed and no actual vote was cast.",
+  "evidence_ids": [
+    "synthetic_observation_001"
+  ],
+  "submitted_at": "2026-12-14T18:00:00-05:00",
+  "agent_run_id": "synthetic_agent_run_001",
+  "execution_authority_granted": false
+}
