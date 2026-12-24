@@ -1,0 +1,24 @@
+{
+  "contract_version": "0.1.0",
+  "is_synthetic": true,
+  "decision_id": "synthetic_decision_001",
+  "motion_id": "synthetic_motion_001",
+  "motion_revision": 1,
+  "evidence_snapshot_id": "synthetic_evidence_snapshot_001",
+  "policy_version": "proposed_policy_v0_1",
+  "policy_status": "proposed",
+  "deliberation_mode": "simulated",
+  "ballot_ids": [
+    "synthetic_ballot_001"
+  ],
+  "threshold_met": null,
+  "council_approval_status": "not_evaluated",
+  "dissent": [],
+  "human_authorization_status": "not_requested",
+  "human_authorization_ref": null,
+  "execution_status": "not_started",
+  "execution_receipt_exists": false,
+  "execution_receipt_ref": null,
+  "recorded_at": "2026-12-14T18:00:00-05:00",
+  "summary": "Synthetic format example. No tally, Council approval, human authorization, or execution occurred."
+}

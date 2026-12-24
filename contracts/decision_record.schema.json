@@ -1,0 +1,352 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:gaia:proposed_contract:decision_record:0.1.0",
+  "title": "Proposed Council decision and action-status record",
+  "description": "A record of distinct recommendation, authorization, and execution states. Threshold satisfaction does not imply approval, approval does not grant human authorization, and authorization does not prove execution.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "contract_version": {
+      "const": "0.1.0"
+    },
+    "is_synthetic": {
+      "type": "boolean",
+      "description": "True for synthetic fixtures. This flag must remain true on every example bundled with this export."
+    },
+    "decision_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 256,
+      "pattern": "^[a-z0-9][a-z0-9_.:-]*$"
+    },
+    "motion_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 256,
+      "pattern": "^[a-z0-9][a-z0-9_.:-]*$"
+    },
+    "motion_revision": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "evidence_snapshot_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 256,
+      "pattern": "^[a-z0-9][a-z0-9_.:-]*$"
+    },
+    "policy_version": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 256,
+      "pattern": "^[a-z0-9][a-z0-9_.:-]*$"
+    },
+    "policy_status": {
+      "enum": [
+        "proposed",
+        "adopted",
+        "superseded"
+      ]
+    },
+    "deliberation_mode": {
+      "enum": [
+        "simulated",
+        "independent_agent"
+      ]
+    },
+    "ballot_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 256,
+        "pattern": "^[a-z0-9][a-z0-9_.:-]*$"
+      },
+      "uniqueItems": true
+    },
+    "threshold_met": {
+      "type": [
+        "boolean",
+        "null"
+      ],
+      "description": "Null means not evaluated. This is a reported outcome of a trusted tally process; the schema does not calculate or authenticate a tally."
+    },
+    "council_approval_status": {
+      "enum": [
+        "not_evaluated",
+        "approved",
+        "not_approved",
+        "deferred"
+      ],
+      "description": "Status of the Council recommendation only. Even approved recommendations are advisory pending actual authorization."
+    },
+    "dissent": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "member_id": {
+            "enum": [
+              "gaia",
+              "atlas",
+              "hermes",
+              "athena",
+              "apollo",
+              "hephaestus",
+              "demeter",
+              "artemis"
+            ]
+          },
+          "ballot_id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 256,
+            "pattern": "^[a-z0-9][a-z0-9_.:-]*$"
+          },
+          "summary": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 8000
+          },
+          "evidence_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256,
+              "pattern": "^[a-z0-9][a-z0-9_.:-]*$"
+            },
+            "uniqueItems": true
+          }
+        },
+        "required": [
+          "member_id",
+          "ballot_id",
+          "summary",
+          "evidence_ids"
+        ]
+      },
+      "description": "Preserved objections. An empty array on an unevaluated record is not a claim of unanimity."
+    },
+    "human_authorization_status": {
+      "enum": [
+        "not_requested",
+        "pending",
+        "authorized",
+        "denied",
+        "revoked"
+      ],
+      "description": "Status applicable to this decision snapshot; authorization validity and scope require an actual trusted record."
+    },
+    "human_authorization_ref": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 256,
+          "pattern": "^[a-z0-9][a-z0-9_.:-]*$"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Reference to the actual applicable human authorization record; null when no such record exists. A fabricated or unresolved identifier is not authorization."
+    },
+    "execution_status": {
+      "enum": [
+        "not_started",
+        "blocked",
+        "running",
+        "succeeded",
+        "failed",
+        "cancelled"
+      ]
+    },
+    "execution_receipt_exists": {
+      "type": "boolean",
+      "description": "Reports whether an actual execution receipt is available. It must be verified by the application, not inferred from a recommendation."
+    },
+    "execution_receipt_ref": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 256,
+          "pattern": "^[a-z0-9][a-z0-9_.:-]*$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "recorded_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "RFC 3339 timestamp with an explicit UTC designator or numeric offset. Validate with format checking enabled.",
+      "pattern": "^\\d{4}-(?:0[1-9]|1[0-2])-(?:0[1-9]|[12]\\d|3[01])[Tt](?:[01]\\d|2[0-3]):[0-5]\\d:[0-5]\\d(?:\\.\\d+)?(?:[Zz]|[+-](?:[01]\\d|2[0-3]):[0-5]\\d)$"
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 8000
+    }
+  },
+  "required": [
+    "contract_version",
+    "is_synthetic",
+    "decision_id",
+    "motion_id",
+    "motion_revision",
+    "evidence_snapshot_id",
+    "policy_version",
+    "policy_status",
+    "deliberation_mode",
+    "ballot_ids",
+    "threshold_met",
+    "council_approval_status",
+    "dissent",
+    "human_authorization_status",
+    "human_authorization_ref",
+    "execution_status",
+    "execution_receipt_exists",
+    "execution_receipt_ref",
+    "recorded_at",
+    "summary"
+  ],
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "council_approval_status": {
+            "const": "approved"
+          }
+        },
+        "required": [
+          "council_approval_status"
+        ]
+      },
+      "then": {
+        "properties": {
+          "threshold_met": {
+            "const": true
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "human_authorization_status": {
+            "const": "authorized"
+          }
+        },
+        "required": [
+          "human_authorization_status"
+        ]
+      },
+      "then": {
+        "properties": {
+          "human_authorization_ref": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 256,
+            "pattern": "^[a-z0-9][a-z0-9_.:-]*$"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "human_authorization_status": {
+            "enum": [
+              "not_requested",
+              "pending"
+            ]
+          }
+        },
+        "required": [
+          "human_authorization_status"
+        ]
+      },
+      "then": {
+        "properties": {
+          "human_authorization_ref": {
+            "type": "null"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "execution_receipt_exists": {
+            "const": true
+          }
+        },
+        "required": [
+          "execution_receipt_exists"
+        ]
+      },
+      "then": {
+        "properties": {
+          "execution_receipt_ref": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 256,
+            "pattern": "^[a-z0-9][a-z0-9_.:-]*$"
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "execution_receipt_ref": {
+            "type": "null"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "execution_status": {
+            "enum": [
+              "running",
+              "succeeded",
+              "failed"
+            ]
+          }
+        },
+        "required": [
+          "execution_status"
+        ]
+      },
+      "then": {
+        "properties": {
+          "policy_status": {
+            "const": "adopted"
+          },
+          "human_authorization_status": {
+            "const": "authorized"
+          },
+          "human_authorization_ref": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 256,
+            "pattern": "^[a-z0-9][a-z0-9_.:-]*$"
+          },
+          "execution_receipt_exists": {
+            "const": true
+          },
+          "execution_receipt_ref": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 256,
+            "pattern": "^[a-z0-9][a-z0-9_.:-]*$"
+          }
+        }
+      }
+    }
+  ]
+}

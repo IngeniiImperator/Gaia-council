@@ -1,0 +1,8 @@
+flowchart TD
+    formal_motion["Formal motion: eight authorized seats"] --> vote_count{"At least seven approvals?"}
+    vote_count -->|No| not_approved["Not approved: revise or escalate"]
+    vote_count -->|Yes| objections{"Material objections cleared?"}
+    objections -->|No| hold_release["Hold and review"]
+    objections -->|Yes| human_authorization{"Required human authorization satisfied?"}
+    human_authorization -->|No| hold_release
+    human_authorization -->|Yes| permitted_execution["Execute within approved permissions"]

@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.0",
+  "foundation_version": "1.0.0-proposed",
+  "mode": "advisory_only",
+  "not_a_runtime": true,
+  "governance_context": "governance/README.md",
+  "assembly": [
+    {
+      "agent_id": "gaia",
+      "components": [
+        "foundation/gaia_continuity_seed.md",
+        "personas/gaia.md"
+      ],
+      "council_membership": true
+    },
+    {
+      "agent_id": "atlas",
+      "components": [
+        "foundation/universal_council_directive.md",
+        "personas/atlas.md"
+      ],
+      "council_membership": true
+    },
+    {
+      "agent_id": "hermes",
+      "components": [
+        "foundation/universal_council_directive.md",
+        "personas/hermes.md"
+      ],
+      "council_membership": true
+    },
+    {
+      "agent_id": "athena",
+      "components": [
+        "foundation/universal_council_directive.md",
+        "personas/athena.md"
+      ],
+      "council_membership": true
+    },
+    {
+      "agent_id": "apollo",
+      "components": [
+        "foundation/universal_council_directive.md",
+        "personas/apollo.md"
+      ],
+      "council_membership": true
+    },
+    {
+      "agent_id": "hephaestus",
+      "components": [
+        "foundation/universal_council_directive.md",
+        "personas/hephaestus.md"
+      ],
+      "council_membership": true
+    },
+    {
+      "agent_id": "demeter",
+      "components": [
+        "foundation/universal_council_directive.md",
+        "personas/demeter.md"
+      ],
+      "council_membership": true
+    },
+    {
+      "agent_id": "artemis",
+      "components": [
+        "foundation/universal_council_directive.md",
+        "personas/artemis.md"
+      ],
+      "council_membership": true
+    }
+  ]
+}
